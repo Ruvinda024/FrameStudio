@@ -1,0 +1,54 @@
+/* ==========================================================================
+   FrameStudio Design Tokens
+   Palette: Obsidian Black · Warm Ivory · Champagne Gold · Warm Neutrals
+   ========================================================================== */
+:root {
+  /* Core Brand Surfaces */
+  --fs-black: #0a0a0c;
+  --fs-charcoal: #131317;
+  --fs-charcoal-elevated: #1b1b21;
+  --fs-ivory: #faf7f2;
+  --fs-alabaster: #f2ece2;
+  --fs-parchment: #e7dfd1;
+
+  /* Champagne Gold Spectrum */
+  --fs-gold: #c9a96e;
+  --fs-gold-light: #e2c997;
+  --fs-gold-dark: #9c7c45;
+  --fs-gold-muted: rgba(201, 169, 110, 0.22);
+
+  /* Ink & Warm Neutrals */
+  --fs-ink-dark: #161513;
+  --fs-ink-muted: #5f5951;
+  --fs-ink-light: #f6f2eb;
+  --fs-ink-light-muted: #b3aba0;
+  --fs-taupe: #8b8276;
+
+  /* Borders & Hairlines */
+  --fs-border-dark: rgba(255, 255, 255, 0.1);
+  --fs-border-light: rgba(22, 21, 19, 0.12);
+  --fs-border-gold: rgba(201, 169, 110, 0.42);
+
+  /* Typography */
+  --fs-font-display: 'Playfair Display', Georgia, serif;
+  --fs-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Radii & Spacing */
+  --fs-radius-xs: 2px;
+  --fs-radius-sm: 4px;
+  --fs-radius-md: 8px;
+  --fs-radius-pill: 999px;
+  --fs-section-py: clamp(4.5rem, 8vw, 7.5rem);
+
+  /* Elevation & Motion */
+  --fs-shadow-soft: 0 20px 50px rgba(0, 0, 0, 0.12);
+  --fs-shadow-dark: 0 28px 65px rgba(0, 0, 0, 0.45);
+  --fs-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Bootstrap Token Overrides */
+  --bs-body-font-family: var(--fs-font-sans);
+  --bs-body-bg: var(--fs-black);
+  --bs-body-color: var(--fs-ink-light);
+  --bs-primary: var(--fs-gold);
+  --bs-border-color: var(--fs-border-dark);
+}
